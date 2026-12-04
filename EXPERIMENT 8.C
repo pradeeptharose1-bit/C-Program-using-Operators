@@ -1,4 +1,4 @@
-
+/// POINTERS, PARAMETERS, PASSING TECHNIQUES AND DYNAMIC MEMORY ALLOCATIONS ///
 #include <stdio.h>
 #include <stdlib.h>
 int addByValue(int a, int b)
