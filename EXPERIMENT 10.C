@@ -1,4 +1,4 @@
-
+/// MINI PROJECT - SUPERMARKET BILLING SYSTEM ///
 #include <stdio.h>
 #include <string.h>
 struct Product
