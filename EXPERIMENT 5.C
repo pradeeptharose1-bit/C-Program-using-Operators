@@ -1,4 +1,4 @@
-
+/// DEMONSTRATE ARRAY OPERATIONS USING 1D AND 2D ARRAYS ///
 #include <stdio.h>
 int main()
 {
